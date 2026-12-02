@@ -1,0 +1,32 @@
+{
+  "clone": "/var/folders/yy/mhp4d7z11y7gt9t08r3_q_vw0000gx/T/atlas-cleanup-scratch-AtNPEX",
+  "remote": "origin",
+  "defaultBranch": "master",
+  "defaultTip": "5b71d82cad4b96289a466a6403d2faaa3e254167",
+  "covered": [
+    {
+      "ref": "refs/heads/binarraybuffer",
+      "sha": "c58be7767a7d8b3a789fe88370f38558339deafb",
+      "kind": "branch",
+      "reason": "its tip c58be7767a7d is in bufferish's history, which holds every commit of it"
+    },
+    {
+      "ref": "refs/heads/buffer_shortage",
+      "sha": "126e2820f2e6a00baa6d4742cb87594245b56171",
+      "kind": "branch",
+      "reason": "its tip 126e2820f2e6 is in bufferish's history, which holds every commit of it"
+    },
+    {
+      "ref": "refs/heads/uint8array",
+      "sha": "2e8c82957ec1293df4613cb2c163bb363bb871c8",
+      "kind": "branch",
+      "reason": "its tip 2e8c82957ec1 is in bufferish's history, which holds every commit of it"
+    }
+  ],
+  "kept": [],
+  "patterns": [
+    "refs/heads/*"
+  ],
+  "apply": true,
+  "at": "2026-12-02T09:16:31.168Z"
+}
